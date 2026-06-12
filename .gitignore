@@ -1,0 +1,8 @@
+/.git/
+/node_modules/
+/_LOCAL
+/.yarn/*
+!/.yarn/releases/*
+!/.yarn/plugins/*
+/dist
+/tsconfig.tsbuildinfo

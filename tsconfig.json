@@ -1,0 +1,11 @@
+{
+  "extends": "@benjie/tsconfig/quick.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "src",
+    "declarationDir": "./dist",
+    "outDir": "./dist"
+  },
+  "include": ["src"],
+  "exclude": ["dist", "build", "node_modules"]
+}
