@@ -30,12 +30,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphile-pro/worker@npm:^0.2.0":
-  version: 0.2.0
-  resolution: "@graphile-pro/worker@npm:0.2.0::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40graphile-pro%2Fworker%2F0.2.0%2Fdaeb57fbdbaa3141603af218391d20b335b07411"
+"@graphile-pro/worker@npm:^0.2.1":
+  version: 0.2.1
+  resolution: "@graphile-pro/worker@npm:0.2.1::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40graphile-pro%2Fworker%2F0.2.1%2Fe5e88be7486f53e65a3c196cf4afc5a0d40ec690"
   dependencies:
     semver: "npm:^7.6.3"
-  checksum: 10/62ff1e342551ab74d7dcdbfc5a3bc0dee8768f79dd6691920dfa3a8df99179fd58986143c87319c0174907e51566a0fcf52aa0b291286d0385ad46493d6e5e3a
+  checksum: 10/24e6dee7972e7a9dccba1b60dc9cf654116fe34344e8283cd7a2e0e1ad33c2f7c7a818525320d42374b909787a94e8c485081fec9c32d6e6bd5eebf7caa21aaf
   languageName: node
   linkType: hard
 
@@ -51,8 +51,8 @@ __metadata:
   resolution: "@localrepo/worker-test@workspace:."
   dependencies:
     "@benjie/tsconfig": "npm:^22.0.3"
-    "@graphile-pro/worker": "npm:^0.2.0"
-    graphile-worker: "npm:^0.17.0"
+    "@graphile-pro/worker": "npm:^0.2.1"
+    graphile-worker: "npm:^0.17.1"
     prettier: "npm:^3.8.3"
     typescript: "npm:^6.0.3"
   dependenciesMeta:
@@ -265,9 +265,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"graphile-worker@npm:^0.17.0":
-  version: 0.17.0
-  resolution: "graphile-worker@npm:0.17.0"
+"graphile-worker@npm:^0.17.1":
+  version: 0.17.1
+  resolution: "graphile-worker@npm:0.17.1"
   dependencies:
     "@graphile/logger": "npm:^0.2.0"
     "@types/debug": "npm:^4.1.10"
@@ -280,7 +280,7 @@ __metadata:
     yargs: "npm:^17.7.2"
   bin:
     graphile-worker: dist/cli.js
-  checksum: 10/44974dd1e32f73576ed30324f7d727d9671e6d3a51bb75592e83c362faee646e31af50b04eccdf83213c26a9e8a894923ec8bb55e5f4e93f732adec6370863aa
+  checksum: 10/f55b463b5d50d1be5992d541fabba172ad306b6237e820def3731c7e9c3c6b9b024688755e306d72407a5560d9dc23f7099071d7edd822802e674e776c3758d1
   languageName: node
   linkType: hard
 
