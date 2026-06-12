@@ -1,4 +1,5 @@
 import type {} from "graphile-worker";
+import { WorkerProPreset } from "@graphile-pro/worker";
 
 const LoadTsPlugin: GraphileConfig.Plugin = {
   name: "LoadTsPlugin",
@@ -19,6 +20,7 @@ const LoadTsPlugin: GraphileConfig.Plugin = {
 };
 
 const preset = {
+  extends: [WorkerProPreset],
   plugins: [LoadTsPlugin],
   worker: {
     connectionString: "postgres:///graphile_worker_test",

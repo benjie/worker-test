@@ -7,7 +7,7 @@
   "scripts": {
     "build": "tsc",
     "start": "graphile-worker",
-    "watch": "node --watch-path=. node_modules/.bin/graphile-worker"
+    "watch": "node --watch-path=tasks --watch-path=node_modules --watch-path=graphile.config.ts node_modules/.bin/graphile-worker"
   },
   "license": "SEE LICENSE IN LICENSE.md",
   "devDependencies": {
