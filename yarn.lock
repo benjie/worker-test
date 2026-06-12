@@ -30,6 +30,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@graphile-pro/worker@npm:^0.2.0":
+  version: 0.2.0
+  resolution: "@graphile-pro/worker@npm:0.2.0::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40graphile-pro%2Fworker%2F0.2.0%2Fdaeb57fbdbaa3141603af218391d20b335b07411"
+  dependencies:
+    semver: "npm:^7.6.3"
+  checksum: 10/62ff1e342551ab74d7dcdbfc5a3bc0dee8768f79dd6691920dfa3a8df99179fd58986143c87319c0174907e51566a0fcf52aa0b291286d0385ad46493d6e5e3a
+  languageName: node
+  linkType: hard
+
 "@graphile/logger@npm:^0.2.0":
   version: 0.2.0
   resolution: "@graphile/logger@npm:0.2.0"
@@ -42,9 +51,13 @@ __metadata:
   resolution: "@localrepo/worker-test@workspace:."
   dependencies:
     "@benjie/tsconfig": "npm:^22.0.3"
+    "@graphile-pro/worker": "npm:^0.2.0"
     graphile-worker: "npm:^0.17.0"
     prettier: "npm:^3.8.3"
     typescript: "npm:^6.0.3"
+  dependenciesMeta:
+    "@graphile-pro/worker":
+      optional: true
   languageName: unknown
   linkType: soft
 
@@ -526,7 +539,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semver@npm:^7.7.2":
+"semver@npm:^7.6.3, semver@npm:^7.7.2":
   version: 7.8.2
   resolution: "semver@npm:7.8.2"
   bin:
