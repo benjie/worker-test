@@ -11,7 +11,7 @@ const LoadTsPlugin: GraphileConfig.Plugin = {
             (d) => d.extension === ".ts" || d.extension === ".mts",
           );
           if (tsFile) {
-            event.handler = await import(tsFile.fullPath);
+            event.handler = (await import(tsFile.fullPath)).default;
           }
         }
       },
