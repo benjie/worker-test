@@ -16,7 +16,7 @@
     "typescript": "^6.0.3"
   },
   "dependencies": {
-    "graphile-worker": "^0.17.1"
+    "graphile-worker": "^0.17.2"
   },
   "optionalDependencies": {
     "@graphile-pro/worker": "^0.2.1"

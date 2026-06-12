@@ -52,7 +52,7 @@ __metadata:
   dependencies:
     "@benjie/tsconfig": "npm:^22.0.3"
     "@graphile-pro/worker": "npm:^0.2.1"
-    graphile-worker: "npm:^0.17.1"
+    graphile-worker: "npm:^0.17.2"
     prettier: "npm:^3.8.3"
     typescript: "npm:^6.0.3"
   dependenciesMeta:
@@ -265,9 +265,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"graphile-worker@npm:^0.17.1":
-  version: 0.17.1
-  resolution: "graphile-worker@npm:0.17.1"
+"graphile-worker@npm:^0.17.2":
+  version: 0.17.2
+  resolution: "graphile-worker@npm:0.17.2"
   dependencies:
     "@graphile/logger": "npm:^0.2.0"
     "@types/debug": "npm:^4.1.10"
@@ -280,7 +280,7 @@ __metadata:
     yargs: "npm:^17.7.2"
   bin:
     graphile-worker: dist/cli.js
-  checksum: 10/f55b463b5d50d1be5992d541fabba172ad306b6237e820def3731c7e9c3c6b9b024688755e306d72407a5560d9dc23f7099071d7edd822802e674e776c3758d1
+  checksum: 10/c75e0fded51d643cd1c59b3e6780b37a6f93571a06b18b41b71799fc19f0e6441d795cdac4323ea31f334012698f66e98e885a40e5df5f9d413d3c748bf119a6
   languageName: node
   linkType: hard
 
